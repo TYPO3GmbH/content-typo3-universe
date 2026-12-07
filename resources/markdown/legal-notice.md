@@ -17,7 +17,7 @@ Internetaddress: [typo3.com](https://typo3.com)
 
 ## Supervisory Board
 
-Olivier Dobberkau, Ric van Westhreenen, Stefan Busemann
+Olivier Dobberkau, Ric van Westhreenen, Stefan Busemann, Ingo Schmitt
 
 ## Register Entry
 
